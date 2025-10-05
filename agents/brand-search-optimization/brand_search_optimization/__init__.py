@@ -13,3 +13,4 @@
 # limitations under the License.
 
 from . import agent
+from brand_search_optimization.agent import root_agent
